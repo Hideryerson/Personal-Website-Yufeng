@@ -62,7 +62,7 @@
 - **引用条目 `.cite`**:ACM 全名格式(全名 + 年份 + 标题 + 斜体 venue + DOI 全链接),本人名字加粗。Selected Projects 卡片与 Publication List 使用同一格式。
 - **卡片 `.card`**:16:10 灰渐变占位图 + `.cite` 引用文本。用于 Selected Projects 和 Teaching。
 - **子页 bio `.bio`**:第三人称介绍段,`.95rem`/1.65 行高,置于 H1 与 tabs 之间;Side A 学术版,Side B 设计师版。
-- **Awards 分侧**:学术奖项(VC Conference Fund、HGSA、Pratt Circle、Presidential Scholarship)在 Side A;设计奖项(AAA、腾讯小程序、互联网+、武田)在 Side B。
+- **Awards 分侧**:学术奖项(VC Conference Fund、Pratt Circle、Presidential Scholarship)在 Side A;设计奖项(AAA、腾讯小程序、互联网+、武田)在 Side B。
 - **项目 `.proj`(Side B)**:3:2 大图 + 标题 + meta + 一句话;整卡是 `<a>` 链接到 `#/design/<slug>` 详情页,悬停标题划线。
 
 ## 5.5 Case Study 详情页(v13 新增)
